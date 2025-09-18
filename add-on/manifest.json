@@ -1,0 +1,22 @@
+{
+  "manifest_version": 2,
+  "name": "Bookmarks Sync Extension",
+  "description": "Automatically sync bookmarks with a Markdown file",
+  "version": "0.1.0",
+  "permissions": [
+    "bookmarks",
+    "nativeMessaging"
+  ],
+  "background": {
+    "scripts": [
+      "background.js"
+    ],
+    "persistent": true
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "@bookmarks-sync.mephi42",
+      "strict_min_version": "109.0"
+    }
+  }
+}
